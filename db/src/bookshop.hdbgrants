@@ -1,24 +1,24 @@
 {
 	"bookshop-db": {
+		"application_user": {
+			"schema_roles": [
+				{
+					"schema": "BOOKSHOPDB",
+					"roles": [
+						"bookshopadmin"
+					]
+				}
+			]
+		},
 		"object_owner": {
 			"schema_roles": [
 				{
 					"schema": "BOOKSHOPDB",
 					"roles": [
-						"bookshopadmin#"
+						"bookshopadmin"
 					]
 				}
 			]
-		},
-    "application_user": {
-      "schema_roles": [
-				{
-					"schema": "BOOKSHOPDB",
-					"roles": [
-						"bookshopadmin#"
-					]
-				}
-			]
-    }
+		}
 	}
 }
