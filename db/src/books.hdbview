@@ -1,0 +1,15 @@
+VIEW cctest_Books AS SELECT
+  BOOKS.createdAt,
+  BOOKS.createdBy,
+  BOOKS.modifiedAt,
+  BOOKS.modifiedBy,
+  BOOKS.ID,
+  BOOKS.title,
+  BOOKS.descr,
+  BOOKS.author_ID,
+  BOOKS.genre_ID,
+  BOOKS.stock,
+  BOOKS.price,
+  BOOKS.currency_code,
+  BOOKS.image
+FROM BOOKS

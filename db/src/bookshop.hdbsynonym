@@ -1,0 +1,14 @@
+{
+  "BOOKS": {
+    "target": {
+      "object": "SAP_CAPIRE_BOOKSHOP_BOOKS",
+      "schema": "BOOKSHOPDB"
+    }
+  },
+  "BOOKS_TEXTS": {
+    "target": {
+      "object": "SAP_CAPIRE_BOOKSHOP_BOOKS_TEXTS",
+      "schema": "BOOKSHOPDB"
+    }
+  }
+}
