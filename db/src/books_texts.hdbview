@@ -1,0 +1,7 @@
+VIEW cctest_Books_texts AS SELECT
+  BOOKS_TEXTS.ID_texts,
+  BOOKS_TEXTS.locale,
+  BOOKS_TEXTS.ID,
+  BOOKS_TEXTS.title,
+  BOOKS_TEXTS.descr
+FROM BOOKS_TEXTS

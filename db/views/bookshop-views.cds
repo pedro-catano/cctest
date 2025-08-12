@@ -1,6 +1,7 @@
 using { Currency, managed, sap } from '@sap/cds/common';
 namespace cctest;
 
+@cds.persistence.exists
 entity Books : managed {
   key ID   : Integer;
   title    : localized String(111)  @mandatory;
@@ -13,6 +14,7 @@ entity Books : managed {
   image    : LargeBinary @Core.MediaType: 'image/png';
 }
 
+@cds.persistence.exists
 entity Authors : managed {
   key ID       : Integer;
   name         : String(111) @mandatory;
@@ -23,6 +25,7 @@ entity Authors : managed {
   books        : Association to many Books on books.author = $self;
 }
 
+@cds.persistence.exists
 entity Genres : sap.common.CodeList {
   key ID   : UUID;
   parent   : Association to Genres;

@@ -1,0 +1,6 @@
+VIEW cctest_Genres AS SELECT
+  GENRES.name,
+  GENRES.descr,
+  GENRES.ID,
+  GENRES.parent_ID
+FROM GENRES

@@ -1,0 +1,12 @@
+VIEW cctest_Authors AS SELECT
+  AUTHORS.createdAt,
+  AUTHORS.createdBy,
+  AUTHORS.modifiedAt,
+  AUTHORS.modifiedBy,
+  AUTHORS.ID,
+  AUTHORS.name,
+  AUTHORS.dateOfBirth,
+  AUTHORS.dateOfDeath,
+  AUTHORS.placeOfBirth,
+  AUTHORS.placeOfDeath
+FROM AUTHORS

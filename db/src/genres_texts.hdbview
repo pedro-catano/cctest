@@ -1,0 +1,6 @@
+VIEW cctest_Genres_texts AS SELECT
+  GENRES_TEXTS.locale,
+  GENRES_TEXTS.name,
+  GENRES_TEXTS.descr,
+  GENRES_TEXTS.ID
+FROM GENRES_TEXTS
