@@ -3,9 +3,9 @@
 		"application_user": {
 			"schema_roles": [
 				{
-					"schema": "BOOKSHOPDB",
+					"schema": "E092F768A1AA46C2BBFC8F38A76AC3F2",
 					"roles": [
-						"bookshopadmin"
+						"BOOKSHOP_EXTERNAL_ACCESS"
 					]
 				}
 			]
@@ -13,9 +13,9 @@
 		"object_owner": {
 			"schema_roles": [
 				{
-					"schema": "BOOKSHOPDB",
+					"schema": "E092F768A1AA46C2BBFC8F38A76AC3F2",
 					"roles": [
-						"bookshopadmin"
+						"BOOKSHOP_EXTERNAL_ACCESS_G#"
 					]
 				}
 			]

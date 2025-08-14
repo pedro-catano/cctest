@@ -1,0 +1,32 @@
+{
+  "BOOKS": {
+    "target": {
+      "object": "SAP_CAPIRE_BOOKSHOP_BOOKS",
+      "schema.configure": "bookshop-db/schema"
+    }
+  },
+  "BOOKS_TEXTS": {
+    "target": {
+      "object": "SAP_CAPIRE_BOOKSHOP_BOOKS_TEXTS",
+      "schema.configure": "bookshop-db/schema"
+    }
+  },
+  "AUTHORS": {
+    "target": {
+      "object": "SAP_CAPIRE_BOOKSHOP_AUTHORS",
+      "schema.configure": "bookshop-db/schema"
+    }
+  },
+  "GENRES": {
+    "target": {
+      "object": "SAP_CAPIRE_BOOKSHOP_GENRES",
+      "schema.configure": "bookshop-db/schema"
+    }
+  },
+  "GENRES_TEXTS": {
+    "target": {
+      "object": "SAP_CAPIRE_BOOKSHOP_GENRES_TEXTS",
+      "schema.configure": "bookshop-db/schema"
+    }
+  }
+}
